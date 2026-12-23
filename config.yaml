@@ -1,0 +1,6 @@
+start_quarter: 2018q1
+end_quarter: 2024q4
+
+paths:
+  raw_dir: data/raw
+  db_path: data/db/faers.duckdb
