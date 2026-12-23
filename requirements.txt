@@ -19,6 +19,7 @@ conda-package-handling @ file:///private/var/folders/sy/f16zz6x50xz3113nwtb9bvq0
 conda_package_streaming @ file:///private/var/folders/c_/qfmhj66j0tn016nkx_th4hxm0000gp/T/abs_b617jwseui/croot/conda-package-streaming_1751307514977/work
 cryptography @ file:///private/var/folders/c_/qfmhj66j0tn016nkx_th4hxm0000gp/T/abs_c6xgxzladj/croot/cryptography_1753084589802/work
 distro @ file:///Users/builder/cbouss/perseverance-python-buildout/croot/distro_1728607015893/work
+duckdb==2.0.1
 frozendict @ file:///Users/builder/cbouss/perseverance-python-buildout/croot/frozendict_1728632786107/work
 idna @ file:///Users/builder/cbouss/perseverance-python-buildout/croot/idna_1728594952911/work
 iniconfig==2.3.1
